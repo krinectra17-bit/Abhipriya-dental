@@ -1,0 +1,112 @@
+:root {
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 128px;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.875rem;
+  --text-3xl: 2.375rem;
+
+  --text-display: clamp(2.375rem, 3.6vw + 0.85rem, 3.65rem);
+  --text-section: clamp(2.125rem, 2.3vw + 1.1rem, 3rem);
+  --text-title: clamp(1.25rem, 0.7vw + 0.95rem, 1.5625rem);
+  --text-lead: clamp(1.0625rem, 0.35vw + 0.95rem, 1.25rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  /* Healthcare Brand Palette in OKLCH: Deep Navy, Soft White, Medical Teal, Light Sky Blue */
+  --color-paper: oklch(98.7% 0.005 232);
+  --color-paper-2: oklch(95.9% 0.011 228);
+  --color-paper-3: oklch(92.4% 0.028 220);
+  --color-sky: oklch(89.5% 0.042 218);
+
+  --color-ink: oklch(21.5% 0.056 245);
+  --color-ink-2: oklch(34.0% 0.042 242);
+  --color-muted: oklch(46.0% 0.028 238);
+  --color-rule: oklch(87.2% 0.018 228);
+
+  --color-navy: oklch(19.0% 0.055 246);
+  --color-navy-2: oklch(24.5% 0.052 246);
+  --color-navy-ink: oklch(97.6% 0.007 226);
+  --color-navy-muted: oklch(81.5% 0.024 222);
+  --color-navy-rule: oklch(33.0% 0.044 245);
+
+  --color-accent: oklch(43.0% 0.110 194);
+  --color-accent-hover: oklch(36.5% 0.104 194);
+  --color-accent-soft: oklch(93.8% 0.032 196);
+  --color-accent-bright: oklch(77.5% 0.104 194);
+  --color-accent-ink: oklch(98.8% 0.004 205);
+
+  --color-focus: oklch(52.0% 0.145 196);
+  --color-error: oklch(49.0% 0.185 24);
+  --color-error-soft: oklch(95.5% 0.032 24);
+  --color-success: oklch(43.5% 0.112 156);
+  --color-success-soft: oklch(94.5% 0.032 156);
+  --color-star: oklch(68.5% 0.148 76);
+
+  --font-display: "Newsreader", Georgia, serif;
+  --font-body: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: var(--font-display);
+
+  --radius-card: 6px;
+  --radius-frame: 10px;
+  --radius-input: 6px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+  --shadow-card: 0 2px 10px oklch(21.5% 0.056 245 / 0.05);
+  --shadow-elevated: 0 12px 32px oklch(19.0% 0.055 246 / 0.09);
+  --tracking-display: -0.025em;
+
+  --container: 1400px;
+  --gutter: 64px;
+  --gap-columns: 32px;
+  --nav-height: 76px;
+  --section-gap-s: 88px;
+  --section-gap: 120px;
+  --section-gap-l: 144px;
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+}
+
+@media (max-width: 60rem) {
+  :root {
+    --gutter: 24px;
+    --section-gap-s: 64px;
+    --section-gap: 88px;
+    --section-gap-l: 104px;
+  }
+}
+
+@media (max-width: 40rem) {
+  :root {
+    --gutter: 16px;
+    --gap-columns: 16px;
+    --nav-height: 68px;
+    --section-gap-s: 56px;
+    --section-gap: 72px;
+    --section-gap-l: 88px;
+  }
+}
